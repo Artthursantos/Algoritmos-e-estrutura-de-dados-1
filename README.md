@@ -21,3 +21,12 @@ Os arquivos .c foram escritos e testados no Geany com o compilador gcc (MinGW-w6
 gcc -Wall -Wextra -o nome_do_programa nome_do_programa.c
 ./nome_do_programa
 ```
+
+## Valgrind
+
+```bash
+sudo apt update
+sudo apt install valgrind
+gcc -Wall -Wextra -g -o nome_do_programa nome_do_programa.c
+valgrind --leak-check=full ./nome_do_programa
+```
